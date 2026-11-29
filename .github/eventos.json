@@ -6,5 +6,5 @@
   { "id": "2026-09-arsenal-aws", "titulo": "O Arsenal AWS", "data": "2026-09-24", "dataTexto": "24 de setembro de 2026", "tipo": "Certificação · Domínio 3", "pasta": "eventos/2026-09-setembro", "codigoHash": null },
   { "id": "2026-10-kiro", "titulo": "AWS Kiro — II Workshop de CC UNIFAL-MG", "data": "2026-10-20", "dataTexto": "20 a 22 de outubro de 2026", "tipo": "Minicurso", "pasta": "eventos/2026-10-outubro", "codigoHash": null },
   { "id": "2026-10-seguranca", "titulo": "Segurança na Nuvem AWS", "data": "2026-10-28", "dataTexto": "28 de outubro de 2026", "tipo": "Certificação · Domínio 2", "pasta": "eventos/2026-10-outubro", "codigoHash": null },
-  { "id": "2026-11-cobranca-e-suporte", "titulo": "Cobrança, Preços e Suporte", "data": "2026-11-01", "dataTexto": "Novembro de 2026", "tipo": "Certificação · Domínio 4", "pasta": "eventos/2026-11-novembro", "codigoHash": null, "prazoPresenca": null }
+  { "id": "2026-11-cobranca-e-suporte", "titulo": "Cobrança, Preços e Suporte", "data": "2026-11-30", "dataTexto": "30 de novembro de 2026", "tipo": "Certificação · Domínio 4", "pasta": "eventos/2026-11-novembro", "codigoHash": "ac915207784060e261cc402e862993fff7e9a72fcc2f7ae016eb7b7e3fe18e18", "prazoPresenca": "2026-11-30T23:59:59-03:00" }
 ]

@@ -114,7 +114,6 @@ Nossa comunidade usa a aba **Issues** para registrar estudos, tirar dúvidas e i
 - **O que é:** o registro de que você esteve em um encontro da Liga.
 - **Quando usar:** logo depois do encontro, com o **código anunciado no dia**.
 - **Como funciona:** digite o código; o robô confirma, soma o evento ao seu perfil público e libera o seu **certificado do AWS Student Builder Group**. O código é apagado da Issue assim que é validado.
-- 👉 **[Registrar presença](https://github.com/melissaalves-stack/awscloudfoundations/issues/new?template=presenca-em-evento.yml)**
 
 ### ❓ 2. Dúvida
 

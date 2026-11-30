@@ -3,7 +3,7 @@
   "nome": "Otavio de Oliveira",
   "avatar": "https://avatars.githubusercontent.com/u/209036575?v=4",
   "desde": "2026-09-07",
-  "totalModulos": 6,
+  "totalModulos": 7,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 6,
+      "feitos": 7,
       "total": 17,
-      "pct": 35,
+      "pct": 41,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -52,6 +52,12 @@
           "titulo": "Proteção de dados e criptografia",
           "caminho": "certificacao-cloud/dominio-2-seguranca-e-conformidade/06-protecao-de-dados-e-criptografia.md",
           "em": "2026-10-29"
+        },
+        {
+          "n": 7,
+          "titulo": "Conformidade e serviços de segurança",
+          "caminho": "certificacao-cloud/dominio-2-seguranca-e-conformidade/07-conformidade-e-servicos-de-seguranca.md",
+          "em": "2026-11-30"
         }
       ]
     },
@@ -82,7 +88,13 @@
       "modulos": []
     }
   ],
-  "medalhas": [],
+  "medalhas": [
+    {
+      "emoji": "🔐",
+      "nome": "Segurança",
+      "trilha": "Certificação Cloud Practitioner"
+    }
+  ],
   "eventos": [],
-  "atualizadoEm": "2026-11-14"
+  "atualizadoEm": "2026-11-30"
 }

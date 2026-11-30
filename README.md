@@ -195,7 +195,6 @@ Tudo o que você registra aqui vira uma página sua no site da Liga — **`awsbu
 | O que você faz | O que você ganha |
 |:--|:--|
 | 📊 Abre um **[Checkpoint de Módulo](https://github.com/melissaalves-stack/awscloudfoundations/issues/new?template=checkpoint-de-modulo.yml)** | O módulo entra no seu perfil, com medalha ao fechar o domínio |
-| 🎟️ Registra **[Presença em Evento](https://github.com/melissaalves-stack/awscloudfoundations/issues/new?template=presenca-em-evento.yml)** com o código do dia | O evento entra no perfil e libera o **certificado do AWS Student Builder Group** |
 | 🏆 Conclui **todos os módulos de uma trilha** | **Certificado de conclusão de trilha** da LACEN, com QR code de validação |
 
 👉 **[Ver os perfis da Liga](https://awsbuildersunifal.vercel.app/u)** &nbsp;·&nbsp; 🎓 **[Emitir certificado](https://awsbuildersunifal.vercel.app/certificado)**

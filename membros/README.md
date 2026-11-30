@@ -23,7 +23,6 @@ Cada perfil mostra as trilhas, os módulos concluídos, as medalhas, os eventos 
 ## Como entro aqui?
 
 - **Registrando um checkpoint** — [📊 Checkpoint de Módulo](https://github.com/melissaalves-stack/awscloudfoundations/issues/new?template=checkpoint-de-modulo.yml)
-- **Registrando presença em um encontro** — [🎟️ Presença em Evento](https://github.com/melissaalves-stack/awscloudfoundations/issues/new?template=presenca-em-evento.yml), com o código anunciado no dia
 
 O robô responde na própria Issue com o link do seu perfil.
 

@@ -3,7 +3,7 @@
   "nome": "Pet",
   "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
   "desde": "2026-09-19",
-  "totalModulos": 10,
+  "totalModulos": 11,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 10,
+      "feitos": 11,
       "total": 17,
-      "pct": 59,
+      "pct": 65,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -75,6 +75,12 @@
           "n": 10,
           "titulo": "Armazenamento: S3, EBS e EFS",
           "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/10-armazenamento-s3-ebs-efs.md",
+          "em": "2026-12-04"
+        },
+        {
+          "n": 11,
+          "titulo": "Redes: VPC, DNS e CloudFront",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/11-redes-vpc-dns-cloudfront.md",
           "em": "2026-12-04"
         }
       ]

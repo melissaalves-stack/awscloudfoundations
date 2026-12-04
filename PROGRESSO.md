@@ -4,7 +4,7 @@
 
 # 📊 Progresso da turma
 
-<sub>Atualizado automaticamente a cada checkpoint registrado · 2026-11-30</sub>
+<sub>Atualizado automaticamente a cada checkpoint registrado · 2026-12-04</sub>
 
 </div>
 
@@ -23,9 +23,9 @@
 | 7 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
 | 8 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
 | 9 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
-| 10 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
-| 11 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
-| 12 | [@Petronio-Jr](https://github.com/Petronio-Jr) | 7 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Petronio-Jr) |
+| 10 | [@Petronio-Jr](https://github.com/Petronio-Jr) | 8 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Petronio-Jr) |
+| 11 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
+| 12 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
 | 13 | [@guilhermereisdev](https://github.com/guilhermereisdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/guilhermereisdev) |
 | 14 | [@JA-Lassister](https://github.com/JA-Lassister) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/JA-Lassister) |
 | 15 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
@@ -201,6 +201,20 @@
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Thyago-bat)
 
+### [@Petronio-Jr](https://github.com/Petronio-Jr)
+
+| Trilha | Progresso | Módulos | % |
+|:--|:--|:--:|:--:|
+| Certificação Cloud Practitioner | `███████████░░░░░░░░░░░░░` | 8/17 | 47% |
+| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
+| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
+
+**Medalhas:**
+
+- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
+
+🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Petronio-Jr)
+
 ### [@MarcosBento06](https://github.com/MarcosBento06)
 
 | Trilha | Progresso | Módulos | % |
@@ -229,20 +243,6 @@
 - 🔐 **Segurança** · Certificação Cloud Practitioner
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Otavio-oliv)
-
-### [@Petronio-Jr](https://github.com/Petronio-Jr)
-
-| Trilha | Progresso | Módulos | % |
-|:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `██████████░░░░░░░░░░░░░░` | 7/17 | 41% |
-| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
-| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
-
-**Medalhas:**
-
-- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
-
-🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Petronio-Jr)
 
 ### [@guilhermereisdev](https://github.com/guilhermereisdev)
 

@@ -3,7 +3,7 @@
   "nome": "Pet",
   "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
   "desde": "2026-09-19",
-  "totalModulos": 7,
+  "totalModulos": 8,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 7,
+      "feitos": 8,
       "total": 17,
-      "pct": 41,
+      "pct": 47,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -58,6 +58,12 @@
           "titulo": "Proteção de dados e criptografia",
           "caminho": "certificacao-cloud/dominio-2-seguranca-e-conformidade/06-protecao-de-dados-e-criptografia.md",
           "em": "2026-11-14"
+        },
+        {
+          "n": 8,
+          "titulo": "Formas de interagir com a AWS",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/08-formas-de-interagir-com-a-aws.md",
+          "em": "2026-12-04"
         }
       ]
     },
@@ -96,5 +102,5 @@
     }
   ],
   "eventos": [],
-  "atualizadoEm": "2026-11-14"
+  "atualizadoEm": "2026-12-04"
 }

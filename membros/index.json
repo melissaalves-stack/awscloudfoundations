@@ -128,6 +128,17 @@
     "trilhasConcluidas": []
   },
   {
+    "login": "Petronio-Jr",
+    "nome": "Pet",
+    "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
+    "totalModulos": 9,
+    "medalhas": [
+      "☁️"
+    ],
+    "eventos": 0,
+    "trilhasConcluidas": []
+  },
+  {
     "login": "Thyago-bat",
     "nome": null,
     "avatar": "https://avatars.githubusercontent.com/u/172563742?v=4",
@@ -147,17 +158,6 @@
     "medalhas": [
       "☁️",
       "🔐"
-    ],
-    "eventos": 0,
-    "trilhasConcluidas": []
-  },
-  {
-    "login": "Petronio-Jr",
-    "nome": "Pet",
-    "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
-    "totalModulos": 8,
-    "medalhas": [
-      "☁️"
     ],
     "eventos": 0,
     "trilhasConcluidas": []

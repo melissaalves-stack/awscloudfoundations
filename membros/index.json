@@ -102,6 +102,19 @@
     ]
   },
   {
+    "login": "Petronio-Jr",
+    "nome": "Pet",
+    "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
+    "totalModulos": 15,
+    "medalhas": [
+      "☁️",
+      "🔐",
+      "🧰"
+    ],
+    "eventos": 0,
+    "trilhasConcluidas": []
+  },
+  {
     "login": "CrispimCesarJulio",
     "nome": "Julio Cesar",
     "avatar": "https://avatars.githubusercontent.com/u/205626421?v=4",
@@ -118,19 +131,6 @@
     "login": "Gabriela-Mazon",
     "nome": "Gabriela Mazon Rabello de Souza",
     "avatar": "https://avatars.githubusercontent.com/u/211520553?v=4",
-    "totalModulos": 14,
-    "medalhas": [
-      "☁️",
-      "🔐",
-      "🧰"
-    ],
-    "eventos": 0,
-    "trilhasConcluidas": []
-  },
-  {
-    "login": "Petronio-Jr",
-    "nome": "Pet",
-    "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
     "totalModulos": 14,
     "medalhas": [
       "☁️",

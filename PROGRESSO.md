@@ -20,9 +20,9 @@
 | 4 | [@gco-code](https://github.com/gco-code) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/gco-code) |
 | 5 | [@frantonissi](https://github.com/frantonissi) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/frantonissi) |
 | 6 | [@J3ff23](https://github.com/J3ff23) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/J3ff23) |
-| 7 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
-| 8 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
-| 9 | [@Petronio-Jr](https://github.com/Petronio-Jr) | 13 | ☁️ 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Petronio-Jr) |
+| 7 | [@Petronio-Jr](https://github.com/Petronio-Jr) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Petronio-Jr) |
+| 8 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
+| 9 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
 | 10 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 11 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
 | 12 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
@@ -154,6 +154,22 @@
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/J3ff23)
 
+### [@Petronio-Jr](https://github.com/Petronio-Jr)
+
+| Trilha | Progresso | Módulos | % |
+|:--|:--|:--:|:--:|
+| Certificação Cloud Practitioner | `████████████████████░░░░` | 14/17 | 82% |
+| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
+| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
+
+**Medalhas:**
+
+- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
+- 🔐 **Segurança** · Certificação Cloud Practitioner
+- 🧰 **Tecnologia e Serviços** · Certificação Cloud Practitioner
+
+🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Petronio-Jr)
+
 ### [@Gabriela-Mazon](https://github.com/Gabriela-Mazon)
 
 | Trilha | Progresso | Módulos | % |
@@ -185,21 +201,6 @@
 - 🧰 **Tecnologia e Serviços** · Certificação Cloud Practitioner
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio)
-
-### [@Petronio-Jr](https://github.com/Petronio-Jr)
-
-| Trilha | Progresso | Módulos | % |
-|:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `██████████████████░░░░░░` | 13/17 | 76% |
-| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
-| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
-
-**Medalhas:**
-
-- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
-- 🧰 **Tecnologia e Serviços** · Certificação Cloud Practitioner
-
-🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Petronio-Jr)
 
 ### [@Thyago-bat](https://github.com/Thyago-bat)
 

@@ -3,7 +3,7 @@
   "nome": "Pet",
   "avatar": "https://avatars.githubusercontent.com/u/211521381?v=4",
   "desde": "2026-09-19",
-  "totalModulos": 11,
+  "totalModulos": 12,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 11,
+      "feitos": 12,
       "total": 17,
-      "pct": 65,
+      "pct": 71,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -82,6 +82,12 @@
           "titulo": "Redes: VPC, DNS e CloudFront",
           "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/11-redes-vpc-dns-cloudfront.md",
           "em": "2026-12-04"
+        },
+        {
+          "n": 12,
+          "titulo": "Bancos de dados",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/12-bancos-de-dados.md",
+          "em": "2026-12-05"
         }
       ]
     },
@@ -120,5 +126,5 @@
     }
   ],
   "eventos": [],
-  "atualizadoEm": "2026-12-04"
+  "atualizadoEm": "2026-12-05"
 }

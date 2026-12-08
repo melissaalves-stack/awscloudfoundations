@@ -34,6 +34,23 @@
     ]
   },
   {
+    "login": "Gabriela-Mazon",
+    "nome": "Gabriela Mazon Rabello de Souza",
+    "avatar": "https://avatars.githubusercontent.com/u/211520553?v=4",
+    "totalModulos": 17,
+    "medalhas": [
+      "☁️",
+      "🔐",
+      "🧰",
+      "💰",
+      "🏆"
+    ],
+    "eventos": 0,
+    "trilhasConcluidas": [
+      "cloud"
+    ]
+  },
+  {
     "login": "gco-code",
     "nome": "Gabriel Cardoso de Oliveira",
     "avatar": "https://avatars.githubusercontent.com/u/324057423?v=4",
@@ -117,19 +134,6 @@
     "trilhasConcluidas": [
       "cloud"
     ]
-  },
-  {
-    "login": "Gabriela-Mazon",
-    "nome": "Gabriela Mazon Rabello de Souza",
-    "avatar": "https://avatars.githubusercontent.com/u/211520553?v=4",
-    "totalModulos": 16,
-    "medalhas": [
-      "☁️",
-      "🔐",
-      "🧰"
-    ],
-    "eventos": 0,
-    "trilhasConcluidas": []
   },
   {
     "login": "CrispimCesarJulio",

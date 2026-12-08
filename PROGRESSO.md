@@ -21,7 +21,7 @@
 | 5 | [@gco-code](https://github.com/gco-code) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/gco-code) |
 | 6 | [@frantonissi](https://github.com/frantonissi) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/frantonissi) |
 | 7 | [@J3ff23](https://github.com/J3ff23) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/J3ff23) |
-| 8 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 15 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
+| 8 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 16 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
 | 9 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
 | 10 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 11 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
@@ -176,7 +176,7 @@
 
 | Trilha | Progresso | Módulos | % |
 |:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `█████████████████████░░░` | 15/17 | 88% |
+| Certificação Cloud Practitioner | `███████████████████████░` | 16/17 | 94% |
 | Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
 | Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
 

@@ -24,7 +24,7 @@
 | 8 | [@frantonissi](https://github.com/frantonissi) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/frantonissi) |
 | 9 | [@J3ff23](https://github.com/J3ff23) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/J3ff23) |
 | 10 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
-| 11 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 11 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 11 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 12 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
 | 12 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 13 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
 | 14 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
@@ -228,7 +228,7 @@
 
 | Trilha | Progresso | Módulos | % |
 |:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `████████████████░░░░░░░░` | 11/17 | 65% |
+| Certificação Cloud Practitioner | `█████████████████░░░░░░░` | 12/17 | 71% |
 | Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
 | Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
 

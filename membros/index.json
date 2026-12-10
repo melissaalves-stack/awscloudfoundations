@@ -173,9 +173,9 @@
     "trilhasConcluidas": []
   },
   {
-    "login": "MarcosBento06",
-    "nome": "Marcos Reis Bento",
-    "avatar": "https://avatars.githubusercontent.com/u/211520622?v=4",
+    "login": "Luis-Unifal",
+    "nome": null,
+    "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
     "totalModulos": 8,
     "medalhas": [
       "☁️",
@@ -185,12 +185,13 @@
     "trilhasConcluidas": []
   },
   {
-    "login": "Luis-Unifal",
-    "nome": null,
-    "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
-    "totalModulos": 7,
+    "login": "MarcosBento06",
+    "nome": "Marcos Reis Bento",
+    "avatar": "https://avatars.githubusercontent.com/u/211520622?v=4",
+    "totalModulos": 8,
     "medalhas": [
-      "☁️"
+      "☁️",
+      "🔐"
     ],
     "eventos": 0,
     "trilhasConcluidas": []

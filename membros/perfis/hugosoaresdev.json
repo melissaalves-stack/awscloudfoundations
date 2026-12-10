@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
   "desde": "2026-09-18",
-  "totalModulos": 7,
+  "totalModulos": 8,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 7,
+      "feitos": 8,
       "total": 17,
-      "pct": 41,
+      "pct": 47,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -58,6 +58,12 @@
           "titulo": "Proteção de dados e criptografia",
           "caminho": "certificacao-cloud/dominio-2-seguranca-e-conformidade/06-protecao-de-dados-e-criptografia.md",
           "em": "2026-12-10"
+        },
+        {
+          "n": 7,
+          "titulo": "Conformidade e serviços de segurança",
+          "caminho": "certificacao-cloud/dominio-2-seguranca-e-conformidade/07-conformidade-e-servicos-de-seguranca.md",
+          "em": "2026-12-10"
         }
       ]
     },
@@ -92,6 +98,11 @@
     {
       "emoji": "☁️",
       "nome": "Conceitos de Nuvem",
+      "trilha": "Certificação Cloud Practitioner"
+    },
+    {
+      "emoji": "🔐",
+      "nome": "Segurança",
       "trilha": "Certificação Cloud Practitioner"
     }
   ],

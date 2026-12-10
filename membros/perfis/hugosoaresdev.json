@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
   "desde": "2026-09-18",
-  "totalModulos": 9,
+  "totalModulos": 10,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 9,
+      "feitos": 10,
       "total": 17,
-      "pct": 53,
+      "pct": 59,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -69,6 +69,12 @@
           "n": 8,
           "titulo": "Formas de interagir com a AWS",
           "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/08-formas-de-interagir-com-a-aws.md",
+          "em": "2026-12-10"
+        },
+        {
+          "n": 9,
+          "titulo": "Computação: EC2, containers e serverless",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/09-computacao-ec2-containers-serverless.md",
           "em": "2026-12-10"
         }
       ]

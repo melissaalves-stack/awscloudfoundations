@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
   "desde": "2026-09-17",
-  "totalModulos": 13,
+  "totalModulos": 14,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 13,
+      "feitos": 14,
       "total": 17,
-      "pct": 76,
+      "pct": 82,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -94,6 +94,12 @@
           "titulo": "Bancos de dados",
           "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/12-bancos-de-dados.md",
           "em": "2026-12-10"
+        },
+        {
+          "n": 13,
+          "titulo": "Escalabilidade e alta disponibilidade",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/13-escalabilidade-e-alta-disponibilidade.md",
+          "em": "2026-12-10"
         }
       ]
     },
@@ -133,6 +139,11 @@
     {
       "emoji": "🔐",
       "nome": "Segurança",
+      "trilha": "Certificação Cloud Practitioner"
+    },
+    {
+      "emoji": "🧰",
+      "nome": "Tecnologia e Serviços",
       "trilha": "Certificação Cloud Practitioner"
     }
   ],

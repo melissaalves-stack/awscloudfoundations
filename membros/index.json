@@ -196,6 +196,17 @@
     "trilhasConcluidas": []
   },
   {
+    "login": "Luis-Unifal",
+    "nome": null,
+    "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
+    "totalModulos": 5,
+    "medalhas": [
+      "☁️"
+    ],
+    "eventos": 0,
+    "trilhasConcluidas": []
+  },
+  {
     "login": "Amoreirinha",
     "nome": "Joaquim Pedro",
     "avatar": "https://avatars.githubusercontent.com/u/175989288?v=4",
@@ -228,17 +239,6 @@
     "login": "JA-Lassister",
     "nome": null,
     "avatar": "https://avatars.githubusercontent.com/u/172282273?v=4",
-    "totalModulos": 4,
-    "medalhas": [
-      "☁️"
-    ],
-    "eventos": 0,
-    "trilhasConcluidas": []
-  },
-  {
-    "login": "Luis-Unifal",
-    "nome": null,
-    "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
     "totalModulos": 4,
     "medalhas": [
       "☁️"

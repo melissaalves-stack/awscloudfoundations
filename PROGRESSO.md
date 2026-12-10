@@ -25,8 +25,8 @@
 | 9 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
 | 10 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 11 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
-| 12 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
-| 13 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 6 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 12 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 7 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 13 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
 | 14 | [@guilhermereisdev](https://github.com/guilhermereisdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/guilhermereisdev) |
 | 15 | [@JA-Lassister](https://github.com/JA-Lassister) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/JA-Lassister) |
 | 16 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
@@ -236,6 +236,20 @@
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/MarcosBento06)
 
+### [@hugosoaresdev](https://github.com/hugosoaresdev)
+
+| Trilha | Progresso | Módulos | % |
+|:--|:--|:--:|:--:|
+| Certificação Cloud Practitioner | `██████████░░░░░░░░░░░░░░` | 7/17 | 41% |
+| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
+| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
+
+**Medalhas:**
+
+- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
+
+🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/hugosoaresdev)
+
 ### [@Otavio-oliv](https://github.com/Otavio-oliv)
 
 | Trilha | Progresso | Módulos | % |
@@ -249,20 +263,6 @@
 - 🔐 **Segurança** · Certificação Cloud Practitioner
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Otavio-oliv)
-
-### [@hugosoaresdev](https://github.com/hugosoaresdev)
-
-| Trilha | Progresso | Módulos | % |
-|:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `████████░░░░░░░░░░░░░░░░` | 6/17 | 35% |
-| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
-| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
-
-**Medalhas:**
-
-- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
-
-🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/hugosoaresdev)
 
 ### [@guilhermereisdev](https://github.com/guilhermereisdev)
 

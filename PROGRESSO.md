@@ -27,13 +27,13 @@
 | 11 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
 | 12 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
 | 13 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
-| 14 | [@guilhermereisdev](https://github.com/guilhermereisdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/guilhermereisdev) |
-| 15 | [@JA-Lassister](https://github.com/JA-Lassister) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/JA-Lassister) |
-| 16 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
-| 17 | [@Diego-Montemor](https://github.com/Diego-Montemor) | 4 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Diego-Montemor) |
-| 18 | [@Vic-Tambasco](https://github.com/Vic-Tambasco) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Vic-Tambasco) |
-| 19 | [@Amoreirinha](https://github.com/Amoreirinha) | 4 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Amoreirinha) |
-| 20 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 3 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
+| 14 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
+| 15 | [@guilhermereisdev](https://github.com/guilhermereisdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/guilhermereisdev) |
+| 16 | [@JA-Lassister](https://github.com/JA-Lassister) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/JA-Lassister) |
+| 17 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
+| 18 | [@Diego-Montemor](https://github.com/Diego-Montemor) | 4 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Diego-Montemor) |
+| 19 | [@Vic-Tambasco](https://github.com/Vic-Tambasco) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Vic-Tambasco) |
+| 20 | [@Amoreirinha](https://github.com/Amoreirinha) | 4 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Amoreirinha) |
 | 21 | [@daviazarias](https://github.com/daviazarias) | 2 | — | [🌐](https://awsbuildersunifal.vercel.app/u/daviazarias) |
 | 22 | [@darlansm47-stack](https://github.com/darlansm47-stack) | 1 | — | [🌐](https://awsbuildersunifal.vercel.app/u/darlansm47-stack) |
 
@@ -265,6 +265,20 @@
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Otavio-oliv)
 
+### [@Luis-Unifal](https://github.com/Luis-Unifal)
+
+| Trilha | Progresso | Módulos | % |
+|:--|:--|:--:|:--:|
+| Certificação Cloud Practitioner | `██████░░░░░░░░░░░░░░░░░░` | 4/17 | 24% |
+| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
+| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
+
+**Medalhas:**
+
+- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
+
+🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Luis-Unifal)
+
 ### [@guilhermereisdev](https://github.com/guilhermereisdev)
 
 | Trilha | Progresso | Módulos | % |
@@ -348,20 +362,6 @@ _Nenhuma medalha ainda — conclua todos os módulos de um domínio para ganhar 
 _Nenhuma medalha ainda — conclua todos os módulos de um domínio para ganhar a primeira!_
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Amoreirinha)
-
-### [@Luis-Unifal](https://github.com/Luis-Unifal)
-
-| Trilha | Progresso | Módulos | % |
-|:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `████░░░░░░░░░░░░░░░░░░░░` | 3/17 | 18% |
-| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
-| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
-
-**Medalhas:**
-
-_Nenhuma medalha ainda — conclua todos os módulos de um domínio para ganhar a primeira!_
-
-🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Luis-Unifal)
 
 ### [@daviazarias](https://github.com/daviazarias)
 

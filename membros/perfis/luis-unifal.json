@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
   "desde": "2026-09-17",
-  "totalModulos": 10,
+  "totalModulos": 11,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 10,
+      "feitos": 11,
       "total": 17,
-      "pct": 59,
+      "pct": 65,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -75,6 +75,12 @@
           "n": 9,
           "titulo": "Computação: EC2, containers e serverless",
           "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/09-computacao-ec2-containers-serverless.md",
+          "em": "2026-12-10"
+        },
+        {
+          "n": 10,
+          "titulo": "Armazenamento: S3, EBS e EFS",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/10-armazenamento-s3-ebs-efs.md",
           "em": "2026-12-10"
         }
       ]

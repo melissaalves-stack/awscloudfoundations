@@ -22,7 +22,7 @@
 | 6 | [@gco-code](https://github.com/gco-code) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/gco-code) |
 | 7 | [@frantonissi](https://github.com/frantonissi) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/frantonissi) |
 | 8 | [@J3ff23](https://github.com/J3ff23) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/J3ff23) |
-| 9 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 15 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
+| 9 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 16 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
 | 10 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
 | 11 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 12 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
@@ -194,7 +194,7 @@
 
 | Trilha | Progresso | Módulos | % |
 |:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `█████████████████████░░░` | 15/17 | 88% |
+| Certificação Cloud Practitioner | `███████████████████████░` | 16/17 | 94% |
 | Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
 | Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
 

@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
   "desde": "2026-09-18",
-  "totalModulos": 8,
+  "totalModulos": 9,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 8,
+      "feitos": 9,
       "total": 17,
-      "pct": 47,
+      "pct": 53,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -63,6 +63,12 @@
           "n": 7,
           "titulo": "Conformidade e serviços de segurança",
           "caminho": "certificacao-cloud/dominio-2-seguranca-e-conformidade/07-conformidade-e-servicos-de-seguranca.md",
+          "em": "2026-12-10"
+        },
+        {
+          "n": 8,
+          "titulo": "Formas de interagir com a AWS",
+          "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/08-formas-de-interagir-com-a-aws.md",
           "em": "2026-12-10"
         }
       ]

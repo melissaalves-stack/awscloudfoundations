@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
   "desde": "2026-09-17",
-  "totalModulos": 16,
+  "totalModulos": 17,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,11 +11,11 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 16,
+      "feitos": 17,
       "total": 17,
-      "pct": 94,
-      "concluida": false,
-      "concluidaEm": null,
+      "pct": 100,
+      "concluida": true,
+      "concluidaEm": "2026-12-10",
       "modulos": [
         {
           "n": 0,
@@ -112,6 +112,12 @@
           "titulo": "Ferramentas de custo",
           "caminho": "certificacao-cloud/dominio-4-cobranca-precos-e-suporte/15-ferramentas-de-custo.md",
           "em": "2026-12-10"
+        },
+        {
+          "n": 16,
+          "titulo": "Suporte e Trusted Advisor",
+          "caminho": "certificacao-cloud/dominio-4-cobranca-precos-e-suporte/16-suporte-e-trusted-advisor.md",
+          "em": "2026-12-10"
         }
       ]
     },
@@ -156,6 +162,16 @@
     {
       "emoji": "🧰",
       "nome": "Tecnologia e Serviços",
+      "trilha": "Certificação Cloud Practitioner"
+    },
+    {
+      "emoji": "💰",
+      "nome": "Cobrança e Suporte",
+      "trilha": "Certificação Cloud Practitioner"
+    },
+    {
+      "emoji": "🏆",
+      "nome": "Trilha completa",
       "trilha": "Certificação Cloud Practitioner"
     }
   ],

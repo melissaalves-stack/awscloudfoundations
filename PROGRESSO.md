@@ -4,7 +4,7 @@
 
 # 📊 Progresso da turma
 
-<sub>Atualizado automaticamente a cada checkpoint registrado · 2026-12-09</sub>
+<sub>Atualizado automaticamente a cada checkpoint registrado · 2026-12-10</sub>
 
 </div>
 
@@ -26,10 +26,10 @@
 | 10 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 11 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
 | 12 | [@Otavio-oliv](https://github.com/Otavio-oliv) | 7 | 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-oliv) |
-| 13 | [@guilhermereisdev](https://github.com/guilhermereisdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/guilhermereisdev) |
-| 14 | [@JA-Lassister](https://github.com/JA-Lassister) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/JA-Lassister) |
-| 15 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
-| 16 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 13 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 5 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 14 | [@guilhermereisdev](https://github.com/guilhermereisdev) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/guilhermereisdev) |
+| 15 | [@JA-Lassister](https://github.com/JA-Lassister) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/JA-Lassister) |
+| 16 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
 | 17 | [@Diego-Montemor](https://github.com/Diego-Montemor) | 4 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Diego-Montemor) |
 | 18 | [@Vic-Tambasco](https://github.com/Vic-Tambasco) | 4 | ☁️ | [🌐](https://awsbuildersunifal.vercel.app/u/Vic-Tambasco) |
 | 19 | [@Amoreirinha](https://github.com/Amoreirinha) | 4 | — | [🌐](https://awsbuildersunifal.vercel.app/u/Amoreirinha) |
@@ -250,6 +250,20 @@
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Otavio-oliv)
 
+### [@hugosoaresdev](https://github.com/hugosoaresdev)
+
+| Trilha | Progresso | Módulos | % |
+|:--|:--|:--:|:--:|
+| Certificação Cloud Practitioner | `███████░░░░░░░░░░░░░░░░░` | 5/17 | 29% |
+| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
+| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
+
+**Medalhas:**
+
+- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
+
+🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/hugosoaresdev)
+
 ### [@guilhermereisdev](https://github.com/guilhermereisdev)
 
 | Trilha | Progresso | Módulos | % |
@@ -291,20 +305,6 @@
 - ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel)
-
-### [@hugosoaresdev](https://github.com/hugosoaresdev)
-
-| Trilha | Progresso | Módulos | % |
-|:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `██████░░░░░░░░░░░░░░░░░░` | 4/17 | 24% |
-| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
-| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
-
-**Medalhas:**
-
-- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
-
-🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/hugosoaresdev)
 
 ### [@Diego-Montemor](https://github.com/Diego-Montemor)
 

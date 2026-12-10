@@ -29,7 +29,7 @@
 <!-- RANKING:INICIO -->
 _Ninguém enviou ainda. Seja a primeira pessoa!_
 
-<sub>Edição: Novembro de 2026 · atualizado em 2026-12-08</sub>
+<sub>Edição: Novembro de 2026 · atualizado em 2026-12-10</sub>
 <!-- RANKING:FIM -->
 
 ## 📚 Edições anteriores

@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
   "desde": "2026-09-18",
-  "totalModulos": 14,
+  "totalModulos": 15,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 14,
+      "feitos": 15,
       "total": 17,
-      "pct": 82,
+      "pct": 88,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -100,6 +100,12 @@
           "titulo": "Escalabilidade e alta disponibilidade",
           "caminho": "certificacao-cloud/dominio-3-tecnologia-e-servicos/13-escalabilidade-e-alta-disponibilidade.md",
           "em": "2026-12-10"
+        },
+        {
+          "n": 14,
+          "titulo": "Modelos de preço",
+          "caminho": "certificacao-cloud/dominio-4-cobranca-precos-e-suporte/14-modelos-de-preco.md",
+          "em": "2026-12-11"
         }
       ]
     },
@@ -148,5 +154,5 @@
     }
   ],
   "eventos": [],
-  "atualizadoEm": "2026-12-10"
+  "atualizadoEm": "2026-12-11"
 }

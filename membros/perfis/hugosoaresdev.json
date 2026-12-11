@@ -3,7 +3,7 @@
   "nome": null,
   "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
   "desde": "2026-09-18",
-  "totalModulos": 15,
+  "totalModulos": 16,
   "trilhas": [
     {
       "slug": "cloud",
@@ -11,9 +11,9 @@
       "codigo": "CLF-C02",
       "cor": "00E582",
       "pasta": "certificacao-cloud",
-      "feitos": 15,
+      "feitos": 16,
       "total": 17,
-      "pct": 88,
+      "pct": 94,
       "concluida": false,
       "concluidaEm": null,
       "modulos": [
@@ -105,6 +105,12 @@
           "n": 14,
           "titulo": "Modelos de preço",
           "caminho": "certificacao-cloud/dominio-4-cobranca-precos-e-suporte/14-modelos-de-preco.md",
+          "em": "2026-12-11"
+        },
+        {
+          "n": 15,
+          "titulo": "Ferramentas de custo",
+          "caminho": "certificacao-cloud/dominio-4-cobranca-precos-e-suporte/15-ferramentas-de-custo.md",
           "em": "2026-12-11"
         }
       ]

@@ -68,6 +68,23 @@
     ]
   },
   {
+    "login": "hugosoaresdev",
+    "nome": null,
+    "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
+    "totalModulos": 17,
+    "medalhas": [
+      "☁️",
+      "🔐",
+      "🧰",
+      "💰",
+      "🏆"
+    ],
+    "eventos": 0,
+    "trilhasConcluidas": [
+      "cloud"
+    ]
+  },
+  {
     "login": "J3ff23",
     "nome": "@J3ffalves",
     "avatar": "https://avatars.githubusercontent.com/u/294670395?v=4",
@@ -151,19 +168,6 @@
     "trilhasConcluidas": [
       "cloud"
     ]
-  },
-  {
-    "login": "hugosoaresdev",
-    "nome": null,
-    "avatar": "https://avatars.githubusercontent.com/u/251601569?v=4",
-    "totalModulos": 16,
-    "medalhas": [
-      "☁️",
-      "🔐",
-      "🧰"
-    ],
-    "eventos": 0,
-    "trilhasConcluidas": []
   },
   {
     "login": "CrispimCesarJulio",

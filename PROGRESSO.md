@@ -14,16 +14,16 @@
 
 | # | Aluno(a) | Módulos concluídos | Medalhas | Perfil |
 |:--:|:--|:--:|:--|:--:|
-| 1 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
-| 2 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
-| 3 | [@Petronio-Jr](https://github.com/Petronio-Jr) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Petronio-Jr) |
-| 4 | [@pereira-devcarlos](https://github.com/pereira-devcarlos) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/pereira-devcarlos) |
-| 5 | [@PedroFerreira5](https://github.com/PedroFerreira5) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/PedroFerreira5) |
-| 6 | [@douglasgiraldello](https://github.com/douglasgiraldello) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/douglasgiraldello) |
-| 7 | [@gco-code](https://github.com/gco-code) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/gco-code) |
-| 8 | [@frantonissi](https://github.com/frantonissi) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/frantonissi) |
-| 9 | [@J3ff23](https://github.com/J3ff23) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/J3ff23) |
-| 10 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 16 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 1 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
+| 2 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
+| 3 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
+| 4 | [@Petronio-Jr](https://github.com/Petronio-Jr) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Petronio-Jr) |
+| 5 | [@pereira-devcarlos](https://github.com/pereira-devcarlos) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/pereira-devcarlos) |
+| 6 | [@PedroFerreira5](https://github.com/PedroFerreira5) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/PedroFerreira5) |
+| 7 | [@douglasgiraldello](https://github.com/douglasgiraldello) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/douglasgiraldello) |
+| 8 | [@gco-code](https://github.com/gco-code) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/gco-code) |
+| 9 | [@frantonissi](https://github.com/frantonissi) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/frantonissi) |
+| 10 | [@J3ff23](https://github.com/J3ff23) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/J3ff23) |
 | 11 | [@CrispimCesarJulio](https://github.com/CrispimCesarJulio) | 14 | ☁️ 🔐 🧰 | [🌐](https://awsbuildersunifal.vercel.app/u/CrispimCesarJulio) |
 | 12 | [@Thyago-bat](https://github.com/Thyago-bat) | 9 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/Thyago-bat) |
 | 13 | [@MarcosBento06](https://github.com/MarcosBento06) | 8 | ☁️ 🔐 | [🌐](https://awsbuildersunifal.vercel.app/u/MarcosBento06) |
@@ -45,6 +45,24 @@
 ---
 
 ## 📈 Detalhe por pessoa
+
+### [@hugosoaresdev](https://github.com/hugosoaresdev)
+
+| Trilha | Progresso | Módulos | % |
+|:--|:--|:--:|:--:|
+| Certificação Cloud Practitioner | `████████████████████████` | 17/17 | 100% |
+| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
+| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
+
+**Medalhas:**
+
+- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
+- 🔐 **Segurança** · Certificação Cloud Practitioner
+- 🧰 **Tecnologia e Serviços** · Certificação Cloud Practitioner
+- 💰 **Cobrança e Suporte** · Certificação Cloud Practitioner
+- 🏆 **Trilha completa** · Certificação Cloud Practitioner
+
+🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/hugosoaresdev)
 
 ### [@Luis-Unifal](https://github.com/Luis-Unifal)
 
@@ -207,22 +225,6 @@
 - 🏆 **Trilha completa** · Certificação Cloud Practitioner
 
 🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/J3ff23)
-
-### [@hugosoaresdev](https://github.com/hugosoaresdev)
-
-| Trilha | Progresso | Módulos | % |
-|:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `███████████████████████░` | 16/17 | 94% |
-| Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
-| Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
-
-**Medalhas:**
-
-- ☁️ **Conceitos de Nuvem** · Certificação Cloud Practitioner
-- 🔐 **Segurança** · Certificação Cloud Practitioner
-- 🧰 **Tecnologia e Serviços** · Certificação Cloud Practitioner
-
-🌐 [Perfil público](https://awsbuildersunifal.vercel.app/u/hugosoaresdev)
 
 ### [@CrispimCesarJulio](https://github.com/CrispimCesarJulio)
 

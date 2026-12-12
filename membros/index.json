@@ -1,5 +1,22 @@
 [
   {
+    "login": "Otavio-A-Miguel",
+    "nome": "Otávio Augusto Miguel",
+    "avatar": "https://avatars.githubusercontent.com/u/211521706?v=4",
+    "totalModulos": 18,
+    "medalhas": [
+      "☁️",
+      "🔐",
+      "🧰",
+      "💰",
+      "🏆"
+    ],
+    "eventos": 0,
+    "trilhasConcluidas": [
+      "cloud"
+    ]
+  },
+  {
     "login": "douglasgiraldello",
     "nome": null,
     "avatar": "https://avatars.githubusercontent.com/u/332257874?v=4",
@@ -105,23 +122,6 @@
     "login": "Luis-Unifal",
     "nome": null,
     "avatar": "https://avatars.githubusercontent.com/u/169729011?v=4",
-    "totalModulos": 17,
-    "medalhas": [
-      "☁️",
-      "🔐",
-      "🧰",
-      "💰",
-      "🏆"
-    ],
-    "eventos": 0,
-    "trilhasConcluidas": [
-      "cloud"
-    ]
-  },
-  {
-    "login": "Otavio-A-Miguel",
-    "nome": "Otávio Augusto Miguel",
-    "avatar": "https://avatars.githubusercontent.com/u/211521706?v=4",
     "totalModulos": 17,
     "medalhas": [
       "☁️",

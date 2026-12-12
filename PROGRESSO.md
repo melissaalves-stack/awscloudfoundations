@@ -14,7 +14,7 @@
 
 | # | Aluno(a) | Módulos concluídos | Medalhas | Perfil |
 |:--:|:--|:--:|:--|:--:|
-| 1 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
+| 1 | [@Otavio-A-Miguel](https://github.com/Otavio-A-Miguel) | 18 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Otavio-A-Miguel) |
 | 2 | [@hugosoaresdev](https://github.com/hugosoaresdev) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/hugosoaresdev) |
 | 3 | [@Luis-Unifal](https://github.com/Luis-Unifal) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Luis-Unifal) |
 | 4 | [@Gabriela-Mazon](https://github.com/Gabriela-Mazon) | 17 | ☁️ 🔐 🧰 💰 🏆 | [🌐](https://awsbuildersunifal.vercel.app/u/Gabriela-Mazon) |
@@ -50,7 +50,7 @@
 
 | Trilha | Progresso | Módulos | % |
 |:--|:--|:--:|:--:|
-| Certificação Cloud Practitioner | `████████████████████████` | 17/17 | 100% |
+| Certificação Cloud Practitioner | `████████████████████████` | 18/17 | 106% |
 | Certificação AI Practitioner | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/14 | 0% |
 | Aprendizado Aprofundado | `░░░░░░░░░░░░░░░░░░░░░░░░` | 0/12 | 0% |
 
